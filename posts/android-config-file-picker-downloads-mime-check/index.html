@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="cloud-journal-seo">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>安卓机场配置文件明明已下载，为什么在客户端里选不到？ · 云淡淡机场指南</title>
+<meta name="description" content="安卓机场客户端导入时看不到已下载的配置文件？检查下载目录、系统文件选择器的类型筛选，以及选中文件后的配置解析。">
+<meta name="keywords" content="安卓配置文件导入,Android文件选择器,下载目录,MIME类型,机场客户端">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://www.yundandan.cc/posts/android-config-file-picker-downloads-mime-check/">
+<meta property="og:title" content="安卓机场配置文件明明已下载，为什么在客户端里选不到？">
+<meta property="og:description" content="安卓机场客户端导入时看不到已下载的配置文件？检查下载目录、系统文件选择器的类型筛选，以及选中文件后的配置解析。">
+<meta property="og:url" content="https://www.yundandan.cc/posts/android-config-file-picker-downloads-mime-check/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="云淡淡机场指南">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://www.yundandan.cc/assets/media/e7348c59-d26b-4766-b8a8-e3bbd19e8fb6.webp"><meta property="og:image:alt" content="安卓机场配置文件明明已下载，为什么在客户端里选不到？">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="安卓机场配置文件明明已下载，为什么在客户端里选不到？">
+<meta name="twitter:description" content="安卓机场客户端导入时看不到已下载的配置文件？检查下载目录、系统文件选择器的类型筛选，以及选中文件后的配置解析。">
+<meta name="twitter:image" content="https://www.yundandan.cc/assets/media/e7348c59-d26b-4766-b8a8-e3bbd19e8fb6.webp"><meta name="twitter:image:alt" content="安卓机场配置文件明明已下载，为什么在客户端里选不到？">
+<meta name="author" content="淡定点"><meta property="article:published_time" content="2026-12-03T09:22:39&#43;08:00"><meta property="article:modified_time" content="2026-12-03T09:22:49&#43;08:00"><meta property="article:tag" content="订阅链接"><meta property="article:tag" content="故障排查">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/android-config-file-picker-downloads-mime-check/#article","@type":"BlogPosting","author":{"@type":"Person","name":"淡定点"},"dateModified":"2026-12-03T09:22:49+08:00","datePublished":"2026-12-03T09:22:39+08:00","description":"安卓机场客户端导入时看不到已下载的配置文件？检查下载目录、系统文件选择器的类型筛选，以及选中文件后的配置解析。","headline":"安卓机场配置文件明明已下载，为什么在客户端里选不到？","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/android-config-file-picker-downloads-mime-check/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/android-config-file-picker-downloads-mime-check/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/android-config-file-picker-downloads-mime-check/","name":"安卓机场配置文件明明已下载，为什么在客户端里选不到？","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https:\/\/www.yundandan.cc\/posts\/android-config-file-picker-downloads-mime-check\/#article","image":["https://www.yundandan.cc/assets/media/e7348c59-d26b-4766-b8a8-e3bbd19e8fb6.webp"]}</script>
+
+<script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/style.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/advertisements.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/search.css"><script defer src="https://www.yundandan.cc/assets/theme/search.js"></script>
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/viewer.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/reader.css">
+<link rel="icon" href="https://www.yundandan.cc/assets/media/388945f5-21b6-4551-a410-76729694a13e.webp">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/artalk.css"><script defer src="https://www.yundandan.cc/assets/theme/artalk.js"></script>
+<script defer src="https://www.yundandan.cc/assets/theme/theme.js"></script>
+<script defer src="https://www.yundandan.cc/assets/theme/reader.js"></script>
+<script defer src="https://www.yundandan.cc/assets/theme/viewer.js"></script>
+<script defer src="https://www.yundandan.cc/assets/theme/image-viewer.js"></script>
+
+<script defer src="https://www.yundandan.cc/assets/theme/interactions.js"></script>
+<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9HNDQC290C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9HNDQC290C');
+</script>
+
+
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/appearance.css">
+<script defer src="https://www.yundandan.cc/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-9HNDQC290C" data-site-hosts="www.yundandan.cc"></script></head>
+
+<body class="reader-page article-page">
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://www.yundandan.cc/"><img src="https://www.yundandan.cc/assets/media/388945f5-21b6-4551-a410-76729694a13e.webp" alt="" width="38" height="38"><span>云淡淡机场指南</span></a>
+<nav id="site-navigation" aria-label="站点导航"><a href="https://www.yundandan.cc/">首页</a><a href="https://www.yundandan.cc/posts/airport-choice-needs-card/">新手起步</a><a href="https://www.yundandan.cc/categories/buying-guide/">选购指南</a><a href="https://www.yundandan.cc/categories/registration/">注册上手</a><a href="https://www.yundandan.cc/categories/clients/">客户端</a><a href="https://www.yundandan.cc/categories/network-experience/">网络体验</a><a href="https://www.yundandan.cc/categories/troubleshooting/">排障手册</a></nav>
+<a class="search-toggle" href="https://www.yundandan.cc/search/" data-open-dialog="search-dialog" aria-haspopup="dialog" aria-controls="search-dialog" aria-label="搜索" title="搜索"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+<button id="theme-mode" class="theme-toggle theme-cycle" type="button" aria-label="明暗模式：跟随系统，点击切换为明亮" title="跟随系统 · 点击切换为明亮">
+<svg class="theme-icon-system" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+<svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg>
+<svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<span id="theme-mode-status" class="visually-hidden" role="status" aria-live="polite"></span>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单" title="打开菜单">
+<svg class="menu-icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+<svg class="menu-icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+</button>
+</div>
+</header>
+
+<div class="page-viewport article-viewport"><div class="page-scroll article-scroll">
+<main id="main" tabindex="-1" class="shell article-shell" data-has-toc="true">
+
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://www.yundandan.cc/">云淡淡机场指南</a></li><li><span aria-current="page">安卓机场配置文件明明已下载，为什么在客户端里选不到？</span></li></ol></nav>
+
+
+
+<article data-pagefind-body>
+<header class="article-header">
+<div class="eyebrow" data-pagefind-ignore>文章</div>
+<h1 data-pagefind-meta="title">安卓机场配置文件明明已下载，为什么在客户端里选不到？</h1>
+<div class="metadata" data-pagefind-ignore><span>淡定点</span><time datetime="2026-12-03T09:22:39&#43;08:00">2026-12-03</time><span><span id="page-views">—</span> 次阅读</span></div>
+<div class="chips" data-pagefind-ignore><a href="https://www.yundandan.cc/categories/clients/">客户端</a></div>
+</header>
+<div class="prose"><p>在安卓浏览器看见“下载完成”，客户端里的“本地导入”却找不到文件时，先用手机的文件应用查它到底保存在哪里。接下来对照客户端是否能选中文件。手机上有一份文件、文件能被系统选择、内容能被客户端接受，是三个可以分别验证的环节。</p>
+<h2 id="heading">从文件应用确认下载结果</h2>
+<p>在手机的“文件”或内置文件管理器里找“下载”。如果当天下载过多份，按日期找刚完成的项目，再查看它的完整文件名和大小。某些设备会把下载保存在你指定的文件夹，也可能保留一个同名的旧副本。先记下真正的保存位置。</p>
+<p>配置请从你已确认的服务商或客户端官方渠道取得。有些入口给的是供客户端填写的订阅 URL，有些给的是文件。若浏览器实际保存了登录页、帮助页或未下载完的内容，重新回到已核对的入口获取真正需要的文件。避免把配置上传到第三方转换页面。</p>
+<h2 id="heading-1">在客户端的本地导入里找同一份文件</h2>
+<p>打开客户端明确写着“从文件导入”或意思相近的入口。如果它使用安卓系统文件选择器，打开侧边栏找到同一存储位置，必要时从“最近”切换到“下载”。Android 的系统选择器可以按应用声明的 MIME 类型筛选项目，因此你在单独的文件应用看得到，在这里可能看不到、或项目无法选中。</p>
+<p><img src="https://www.yundandan.cc/assets/media/e7348c59-d26b-4766-b8a8-e3bbd19e8fb6.webp" alt="资料夹里两种文件经过筛选器，只有方形标记的文件出现在选择结果中"></p>
+<p><em>示意图。文件可以留在下载目录，应用的文件类型筛选只会列出符合条件的项目。</em></p>
+<p>位置已经一致时，核对该客户端明确支持的导入格式，并确认下载端导出的是对应选项。以改扩展名的方式勉强让文件出现，内容仍可能完全一样。需要重新导出时保留原件，给新文件独立命名，避免把两次结果混在一起。若界面让你授权一整个文件夹，先回到客户端找“选单个文件”入口。Android 11 及以上对整目录授权与单文件选择采用了不同限制。</p>
+<h2 id="heading-2">从失败发生在哪一步安排下一步</h2>
+<p>文件应用也找不到，回下载入口确认保存位置和完成状态。文件应用能看到但选择器不可选，优先核对客户端支持的类型和导入入口。能够选中却看到解析错误，就把错误原文、客户端版本和来源给出的导出格式记下来，向可信支持渠道核对格式或核心兼容性。</p>
+<p>导入完成后，用客户端的配置列表确认新增条目，只验证这份配置是否出现和能否使用。公开截图时遮住文件名中可能带有的账号或标识。能够准确描述失败发生在哪一层，通常比尝试更多权限或反复下载更省时间。</p>
+<h2 id="heading-3">来源</h2>
+<p>核验日期 2026-12-03（北京时间）。</p>
+<ul>
+<li><a href="https://developer.android.com/training/data-storage/shared/documents-files?hl=en">Android 开发者文档的共享文件访问说明</a></li>
+<li><a href="https://support.google.com/android/answer/9110661?hl=en-GB">Android 帮助的查找和删除文件指南</a></li>
+</ul>
+</div>
+<div class="article-likes" data-pagefind-ignore>
+<button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+<span id="page-like-label">点赞</span><span id="page-like-count">—</span>
+</button><p id="page-like-message" role="status"></p>
+</div>
+<div class="article-tags" data-pagefind-ignore><a href="https://www.yundandan.cc/tags/subscription/"># 订阅链接</a><a href="https://www.yundandan.cc/tags/troubleshooting/"># 故障排查</a></div>
+<nav class="pagination" aria-label="相邻文章" data-pagefind-ignore><a href="https://www.yundandan.cc/posts/airport-choice-needs-card/">← 上一篇</a><a href="https://www.yundandan.cc/posts/windows-ethernet-link-speed-before-proxy-test/">下一篇 →</a></nav>
+<section class="comments-section" data-pagefind-ignore><h2>评论</h2><div id="comments"></div></section>
+</article>
+
+<div class="article-rail">
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">从文件应用确认下载结果</a><a class="level-2" href="#heading-1">在客户端的本地导入里找同一份文件</a><a class="level-2" href="#heading-2">从失败发生在哪一步安排下一步</a><a class="level-2" href="#heading-3">来源</a></nav></aside>
+<aside class="ad-slot" aria-label="文章相关内容" data-ad-position="article_sidebar" data-pagefind-ignore><a class="ad-card ad-card-mixed" href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="sponsored noopener noreferrer" aria-label="FlyBit · 文章推荐（在新标签页打开）" data-ad-link>
+<img class="ad-image" src="https://www.yundandan.cc/assets/media/a5235637-d88c-4eac-984a-ea7aff526fc6.png" alt="FlyBit · 文章推荐" loading="lazy" decoding="async" width="150" height="150">
+<div class="ad-copy"><h3>FlyBit</h3>
+<p>由此开启，下一程连接</p>
+</div>
+</a><a class="ad-card ad-card-mixed" href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="sponsored noopener noreferrer" aria-label="99吧 · 文章推荐（在新标签页打开）" data-ad-link>
+<img class="ad-image" src="https://www.yundandan.cc/assets/media/42757820-e5e0-43f5-adcb-95a95accc72b.jpg" alt="99吧 · 文章推荐" loading="lazy" decoding="async" width="147" height="150">
+<div class="ad-copy"><h3>99吧</h3>
+<p>探索更多，连接更多可能</p>
+</div>
+</a></aside></div>
+
+</main>
+
+<footer class="site-footer">
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
+<span>© 2026 云淡淡机场指南</span>
+</footer>
+
+</div>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" title="返回顶部" hidden>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V8m-5 5 5-5 5 5"/></svg>
+</button>
+</div>
+
+
+<dialog id="search-dialog" class="reader-dialog site-search" aria-labelledby="search-title" data-reader-dialog data-pagefind-ignore>
+<header class="reader-dialog-header"><h2 id="search-title">搜索文章</h2><button class="dialog-close" type="button" data-close-dialog aria-label="关闭搜索" title="关闭搜索">×</button></header>
+<div class="reader-dialog-body">
+
+<div id="site-search-ui" data-module="https://www.yundandan.cc/pagefind/pagefind-component-ui.js" data-stylesheet="https://www.yundandan.cc/pagefind/pagefind-component-ui.css" hidden>
+
+<pagefind-config bundle-path="https://www.yundandan.cc/pagefind/" base-url="https://www.yundandan.cc/" lang="zh-cn" no-worker></pagefind-config>
+<pagefind-input placeholder="搜索文章标题或正文"></pagefind-input>
+<pagefind-summary></pagefind-summary>
+<pagefind-results></pagefind-results>
+</div>
+<p id="search-status" class="search-status" role="status">正在加载搜索…</p>
+<button id="search-retry" class="button" type="button" hidden>重新加载</button>
+
+</div>
+</dialog>
+
+<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/e130b054-85ca-436f-9d86-4f8ab2119754/","pageTitle":"安卓机场配置文件明明已下载，为什么在客户端里选不到？","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-26a911ac-11d7-4bb2-b8c8-69961589ef8a","views":true,"viewsBase":0}</script>
+
+</body></html>
