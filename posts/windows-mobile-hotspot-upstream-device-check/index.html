@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="cloud-journal-seo">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows 11 开了移动热点，平板走的是哪条网络？先核对共享来源 · 云淡淡机场指南</title>
+<meta name="description" content="Windows 11 开移动热点后另一台设备能上网吗？核对共享来源、Wi-Fi 接入和两端公开网页验收，避免误用蜂窝流量。">
+<meta name="keywords" content="机场推荐,Windows 11 移动热点,共享来源,热点无网络,设备网络验收">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://www.yundandan.cc/posts/windows-mobile-hotspot-upstream-device-check/">
+<meta property="og:title" content="Windows 11 开了移动热点，平板走的是哪条网络？先核对共享来源">
+<meta property="og:description" content="Windows 11 开移动热点后另一台设备能上网吗？核对共享来源、Wi-Fi 接入和两端公开网页验收，避免误用蜂窝流量。">
+<meta property="og:url" content="https://www.yundandan.cc/posts/windows-mobile-hotspot-upstream-device-check/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="云淡淡机场指南">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://www.yundandan.cc/assets/media/67bf6078-789f-440b-8637-36254eec7fda.webp"><meta property="og:image:alt" content="Windows 11 开了移动热点，平板走的是哪条网络？先核对共享来源">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Windows 11 开了移动热点，平板走的是哪条网络？先核对共享来源">
+<meta name="twitter:description" content="Windows 11 开移动热点后另一台设备能上网吗？核对共享来源、Wi-Fi 接入和两端公开网页验收，避免误用蜂窝流量。">
+<meta name="twitter:image" content="https://www.yundandan.cc/assets/media/67bf6078-789f-440b-8637-36254eec7fda.webp"><meta name="twitter:image:alt" content="Windows 11 开了移动热点，平板走的是哪条网络？先核对共享来源">
+<meta name="author" content="淡定点"><meta property="article:published_time" content="2026-12-07T09:31:03&#43;08:00"><meta property="article:modified_time" content="2026-12-07T09:31:20&#43;08:00"><meta property="article:tag" content="故障排查">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/windows-mobile-hotspot-upstream-device-check/#article","@type":"BlogPosting","author":{"@type":"Person","name":"淡定点"},"dateModified":"2026-12-07T09:31:20+08:00","datePublished":"2026-12-07T09:31:03+08:00","description":"Windows 11 开移动热点后另一台设备能上网吗？核对共享来源、Wi-Fi 接入和两端公开网页验收，避免误用蜂窝流量。","headline":"Windows 11 开了移动热点，平板走的是哪条网络？先核对共享来源","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/windows-mobile-hotspot-upstream-device-check/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/windows-mobile-hotspot-upstream-device-check/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/windows-mobile-hotspot-upstream-device-check/","name":"Windows 11 开了移动热点，平板走的是哪条网络？先核对共享来源","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https:\/\/www.yundandan.cc\/posts\/windows-mobile-hotspot-upstream-device-check\/#article","image":["https://www.yundandan.cc/assets/media/67bf6078-789f-440b-8637-36254eec7fda.webp"]}</script>
+
+<script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/style.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/advertisements.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/search.css"><script defer src="https://www.yundandan.cc/assets/theme/search.js"></script>
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/viewer.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/reader.css">
+<link rel="icon" href="https://www.yundandan.cc/assets/media/388945f5-21b6-4551-a410-76729694a13e.webp">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/artalk.css"><script defer src="https://www.yundandan.cc/assets/theme/artalk.js"></script>
+<script defer src="https://www.yundandan.cc/assets/theme/theme.js"></script>
+<script defer src="https://www.yundandan.cc/assets/theme/reader.js"></script>
+<script defer src="https://www.yundandan.cc/assets/theme/viewer.js"></script>
+<script defer src="https://www.yundandan.cc/assets/theme/image-viewer.js"></script>
+
+<script defer src="https://www.yundandan.cc/assets/theme/interactions.js"></script>
+<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9HNDQC290C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9HNDQC290C');
+</script>
+
+
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/appearance.css">
+<script defer src="https://www.yundandan.cc/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-9HNDQC290C" data-site-hosts="www.yundandan.cc"></script></head>
+
+<body class="reader-page article-page">
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://www.yundandan.cc/"><img src="https://www.yundandan.cc/assets/media/388945f5-21b6-4551-a410-76729694a13e.webp" alt="" width="38" height="38"><span>云淡淡机场指南</span></a>
+<nav id="site-navigation" aria-label="站点导航"><a href="https://www.yundandan.cc/">首页</a><a href="https://www.yundandan.cc/posts/airport-choice-needs-card/">新手起步</a><a href="https://www.yundandan.cc/categories/buying-guide/">选购指南</a><a href="https://www.yundandan.cc/categories/registration/">注册上手</a><a href="https://www.yundandan.cc/categories/clients/">客户端</a><a href="https://www.yundandan.cc/categories/network-experience/">网络体验</a><a href="https://www.yundandan.cc/categories/troubleshooting/">排障手册</a></nav>
+<a class="search-toggle" href="https://www.yundandan.cc/search/" data-open-dialog="search-dialog" aria-haspopup="dialog" aria-controls="search-dialog" aria-label="搜索" title="搜索"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+<button id="theme-mode" class="theme-toggle theme-cycle" type="button" aria-label="明暗模式：跟随系统，点击切换为明亮" title="跟随系统 · 点击切换为明亮">
+<svg class="theme-icon-system" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+<svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg>
+<svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<span id="theme-mode-status" class="visually-hidden" role="status" aria-live="polite"></span>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单" title="打开菜单">
+<svg class="menu-icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+<svg class="menu-icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+</button>
+</div>
+</header>
+
+<div class="page-viewport article-viewport"><div class="page-scroll article-scroll">
+<main id="main" tabindex="-1" class="shell article-shell" data-has-toc="true">
+
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://www.yundandan.cc/">云淡淡机场指南</a></li><li><span aria-current="page">Windows 11 开了移动热点，平板走的是哪条网络？先核对共享来源</span></li></ol></nav>
+
+
+
+<article data-pagefind-body>
+<header class="article-header">
+<div class="eyebrow" data-pagefind-ignore>文章</div>
+<h1 data-pagefind-meta="title">Windows 11 开了移动热点，平板走的是哪条网络？先核对共享来源</h1>
+<div class="metadata" data-pagefind-ignore><span>淡定点</span><time datetime="2026-12-07T09:31:03&#43;08:00">2026-12-07</time><span><span id="page-views">—</span> 次阅读</span></div>
+<div class="chips" data-pagefind-ignore><a href="https://www.yundandan.cc/categories/network-experience/">网络体验</a></div>
+</header>
+<div class="prose"><p>平板的 Wi-Fi 名称已经显示为 Windows 电脑发出的热点，打开网页却失败，先到电脑上看看“共享我的 Internet 连接来源”选了哪项。连上热点说明设备接入了这段无线网络。平板能否上网，还取决于电脑选择共享的连接和实际流量路径。</p>
+<h2 id="heading">认清两个下拉框</h2>
+<p>在 Windows 11 打开“设置 → 网络和 Internet → 移动热点”。上游列表对应官方帮助所说的 <strong>Share my internet connection from</strong>，按设备实际可用项选择 Wi-Fi、以太网或蜂窝数据。<strong>Share over</strong> 选择如何把连接给其他设备，本文用 Wi-Fi。支持项和显示文字可能随设备、系统语言和管理员策略而变。</p>
+<p><img src="https://www.yundandan.cc/assets/media/67bf6078-789f-440b-8637-36254eec7fda.webp" alt="路由器用网线连 Windows 电脑，平板通过 Wi-Fi 接入电脑热点"></p>
+<p><em>示意图。网线是电脑的上游，Wi-Fi 是电脑与平板之间的一段，两个连接可以不同。</em></p>
+<p>电脑同时插网线、连 Wi-Fi 时，别仅凭任务栏图标猜来源。先在热点设置记录目前选项，再看该连接是否正常。如果电脑具备蜂窝模块，分享蜂窝连接会用到它的数据套餐。平时走网线时，换来源之前先确认有没有计费上限。测试用的热点名称和密码，只提供给自己要接入的设备。</p>
+<h2 id="heading-1">做电脑和平板两次小验收</h2>
+<ol>
+<li>在电脑访问一个小型公开 HTTPS 页面，记录时间、选中的上游和结果。电脑本机已打不开页面时，先按所选上游核对连接，少改热点选项。</li>
+<li>打开热点后，让自己的平板接入这一个 Wi-Fi 名称。平板有蜂窝数据且会自动补位时，测试期间可以临时关闭平板蜂窝数据，或使用仅有 Wi-Fi 的设备。用浏览器访问同一个公开页面，确认拿到实际内容。结束后恢复自己的移动数据设置。</li>
+<li>如果平板无法关联热点，核对名称和密码，查看电脑侧的连接设备提示。已经接入、但页面打不开时，回到电脑复查所选上游是否有网。保留这两处结果，再决定查本机客户端还是热点配置。</li>
+</ol>
+<h2 id="heading-2">记录各设备的实际结果</h2>
+<p>用自己的机场客户端时，电脑应用可能只处理电脑自己的部分请求。微软帮助说明的是 Windows 可以怎样共享 Internet 连接。平板是否经过特定的代理或 VPN，仍要依据客户端支持范围和两端实际试验；看到电脑上的连接图标无法替代平板测试。</p>
+<p>给每台设备写一行，记下连接方式、上游、访问结果和是否临时关过蜂窝。更换上游时保持其余条件一致，确认实际要用的网页或应用能正常加载。平时参考机场推荐挑选多设备方案，也可用这张表比较各设备分别安装和使用热点时的体验。</p>
+<h2 id="heading-3">来源</h2>
+<p>核验日期 2026-12-07（北京时间）。</p>
+<ul>
+<li><a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/use-your-windows-device-as-a-mobile-hotspot">微软支持：使用 Windows 设备作为移动热点</a></li>
+<li><a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/cellular-settings-in-windows">微软支持：Windows 蜂窝网络设置</a></li>
+</ul>
+</div>
+<div class="article-likes" data-pagefind-ignore>
+<button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+<span id="page-like-label">点赞</span><span id="page-like-count">—</span>
+</button><p id="page-like-message" role="status"></p>
+</div>
+<div class="article-tags" data-pagefind-ignore><a href="https://www.yundandan.cc/tags/troubleshooting/"># 故障排查</a></div>
+<nav class="pagination" aria-label="相邻文章" data-pagefind-ignore><a href="https://www.yundandan.cc/posts/airport-choice-needs-card/">← 上一篇</a><a href="https://www.yundandan.cc/posts/txdpn-warning-topup-page-lifetime-quota-check-20261206/">下一篇 →</a></nav>
+<section class="comments-section" data-pagefind-ignore><h2>评论</h2><div id="comments"></div></section>
+</article>
+
+<div class="article-rail">
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">认清两个下拉框</a><a class="level-2" href="#heading-1">做电脑和平板两次小验收</a><a class="level-2" href="#heading-2">记录各设备的实际结果</a><a class="level-2" href="#heading-3">来源</a></nav></aside>
+<aside class="ad-slot" aria-label="文章相关内容" data-ad-position="article_sidebar" data-pagefind-ignore><a class="ad-card ad-card-mixed" href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="sponsored noopener noreferrer" aria-label="FlyBit · 文章推荐（在新标签页打开）" data-ad-link>
+<img class="ad-image" src="https://www.yundandan.cc/assets/media/a5235637-d88c-4eac-984a-ea7aff526fc6.png" alt="FlyBit · 文章推荐" loading="lazy" decoding="async" width="150" height="150">
+<div class="ad-copy"><h3>FlyBit</h3>
+<p>由此开启，下一程连接</p>
+</div>
+</a><a class="ad-card ad-card-mixed" href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="sponsored noopener noreferrer" aria-label="99吧 · 文章推荐（在新标签页打开）" data-ad-link>
+<img class="ad-image" src="https://www.yundandan.cc/assets/media/42757820-e5e0-43f5-adcb-95a95accc72b.jpg" alt="99吧 · 文章推荐" loading="lazy" decoding="async" width="147" height="150">
+<div class="ad-copy"><h3>99吧</h3>
+<p>探索更多，连接更多可能</p>
+</div>
+</a></aside></div>
+
+</main>
+
+<footer class="site-footer">
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
+<span>© 2026 云淡淡机场指南</span>
+</footer>
+
+</div>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" title="返回顶部" hidden>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V8m-5 5 5-5 5 5"/></svg>
+</button>
+</div>
+
+
+<dialog id="search-dialog" class="reader-dialog site-search" aria-labelledby="search-title" data-reader-dialog data-pagefind-ignore>
+<header class="reader-dialog-header"><h2 id="search-title">搜索文章</h2><button class="dialog-close" type="button" data-close-dialog aria-label="关闭搜索" title="关闭搜索">×</button></header>
+<div class="reader-dialog-body">
+
+<div id="site-search-ui" data-module="https://www.yundandan.cc/pagefind/pagefind-component-ui.js" data-stylesheet="https://www.yundandan.cc/pagefind/pagefind-component-ui.css" hidden>
+
+<pagefind-config bundle-path="https://www.yundandan.cc/pagefind/" base-url="https://www.yundandan.cc/" lang="zh-cn" no-worker></pagefind-config>
+<pagefind-input placeholder="搜索文章标题或正文"></pagefind-input>
+<pagefind-summary></pagefind-summary>
+<pagefind-results></pagefind-results>
+</div>
+<p id="search-status" class="search-status" role="status">正在加载搜索…</p>
+<button id="search-retry" class="button" type="button" hidden>重新加载</button>
+
+</div>
+</dialog>
+
+<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/daead98d-552f-407a-bfb1-da5147c4d00a/","pageTitle":"Windows 11 开了移动热点，平板走的是哪条网络？先核对共享来源","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-26a911ac-11d7-4bb2-b8c8-69961589ef8a","views":true,"viewsBase":0}</script>
+
+</body></html>
