@@ -5,11 +5,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>iPhone开机场后消息推送延迟？分清APNs、后台刷新与网络路径 · 云淡淡机场指南</title>
-<meta name="description" content="iPhone开机场后消息晚到，先分清没有显示通知、后台内容没刷新和应用连接异常。按通知设置、APNs路径与同条件对照逐层检查，附消息时间线、四格实验和脱敏反馈模板。">
-<meta name="keywords" content="iPhone机场推送延迟,APNs网络,通知延迟,后台刷新,代理排查">
+<meta name="description" content="iPhone 消息推送延迟时，区分通知权限、App 前台内容、后台刷新和 Apple 推送服务状态，按时间线记录现象并结合官方说明辨认原因；不要只凭 VPN 图标判定服务故障。">
+<meta name="keywords" content="iPhone消息推送延迟,iPhone通知权限,APNs,后台App刷新">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://www.yundandan.cc/posts/iphone-proxy-notification-delay-apns-check/">
 <meta property="og:title" content="iPhone开机场后消息推送延迟？分清APNs、后台刷新与网络路径">
-<meta property="og:description" content="iPhone开机场后消息晚到，先分清没有显示通知、后台内容没刷新和应用连接异常。按通知设置、APNs路径与同条件对照逐层检查，附消息时间线、四格实验和脱敏反馈模板。">
+<meta property="og:description" content="iPhone 消息推送延迟时，区分通知权限、App 前台内容、后台刷新和 Apple 推送服务状态，按时间线记录现象并结合官方说明辨认原因；不要只凭 VPN 图标判定服务故障。">
 <meta property="og:url" content="https://www.yundandan.cc/posts/iphone-proxy-notification-delay-apns-check/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="云淡淡机场指南">
@@ -17,17 +17,17 @@
 <meta property="og:image" content="https://www.yundandan.cc/assets/media/9d7f98c6-fa86-4880-a798-83f5b6d2e066.webp"><meta property="og:image:alt" content="iPhone开机场后消息推送延迟？分清APNs、后台刷新与网络路径">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="iPhone开机场后消息推送延迟？分清APNs、后台刷新与网络路径">
-<meta name="twitter:description" content="iPhone开机场后消息晚到，先分清没有显示通知、后台内容没刷新和应用连接异常。按通知设置、APNs路径与同条件对照逐层检查，附消息时间线、四格实验和脱敏反馈模板。">
+<meta name="twitter:description" content="iPhone 消息推送延迟时，区分通知权限、App 前台内容、后台刷新和 Apple 推送服务状态，按时间线记录现象并结合官方说明辨认原因；不要只凭 VPN 图标判定服务故障。">
 <meta name="twitter:image" content="https://www.yundandan.cc/assets/media/9d7f98c6-fa86-4880-a798-83f5b6d2e066.webp"><meta name="twitter:image:alt" content="iPhone开机场后消息推送延迟？分清APNs、后台刷新与网络路径">
-<meta name="author" content="淡定点"><meta property="article:published_time" content="2026-11-02T14:44:19&#43;08:00"><meta property="article:modified_time" content="2026-11-09T02:40:51&#43;08:00"><meta property="article:tag" content="试用评估"><meta property="article:tag" content="故障排查"><meta property="article:tag" content="代理分流">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/iphone-proxy-notification-delay-apns-check/#article","@type":"BlogPosting","author":{"@type":"Person","name":"淡定点"},"dateModified":"2026-11-09T02:40:51+08:00","datePublished":"2026-11-02T14:44:19+08:00","description":"iPhone开机场后消息晚到，先分清没有显示通知、后台内容没刷新和应用连接异常。按通知设置、APNs路径与同条件对照逐层检查，附消息时间线、四格实验和脱敏反馈模板。","headline":"iPhone开机场后消息推送延迟？分清APNs、后台刷新与网络路径","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/iphone-proxy-notification-delay-apns-check/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/iphone-proxy-notification-delay-apns-check/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/iphone-proxy-notification-delay-apns-check/","name":"iPhone开机场后消息推送延迟？分清APNs、后台刷新与网络路径","position":2}]}]}</script>
+<meta name="author" content="淡定点"><meta property="article:published_time" content="2026-11-02T14:44:19&#43;08:00"><meta property="article:modified_time" content="2026-12-09T21:15:24&#43;08:00"><meta property="article:tag" content="试用评估"><meta property="article:tag" content="故障排查"><meta property="article:tag" content="代理分流">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/iphone-proxy-notification-delay-apns-check/#article","@type":"BlogPosting","author":{"@type":"Person","name":"淡定点"},"dateModified":"2026-12-09T21:15:24+08:00","datePublished":"2026-11-02T14:44:19+08:00","description":"iPhone 消息推送延迟时，区分通知权限、App 前台内容、后台刷新和 Apple 推送服务状态，按时间线记录现象并结合官方说明辨认原因；不要只凭 VPN 图标判定服务故障。","headline":"iPhone开机场后消息推送延迟？分清APNs、后台刷新与网络路径","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/iphone-proxy-notification-delay-apns-check/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/iphone-proxy-notification-delay-apns-check/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/iphone-proxy-notification-delay-apns-check/","name":"iPhone开机场后消息推送延迟？分清APNs、后台刷新与网络路径","position":2}]}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https:\/\/www.yundandan.cc\/posts\/iphone-proxy-notification-delay-apns-check\/#article","image":["https://www.yundandan.cc/assets/media/9d7f98c6-fa86-4880-a798-83f5b6d2e066.webp"]}</script>
 
 <script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/style.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/advertisements.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/search.css"><script defer src="https://www.yundandan.cc/assets/theme/search.js"></script>
-<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-image-dimensions-1.0.8.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/viewer.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/reader.css">
 <link rel="icon" href="https://www.yundandan.cc/assets/media/388945f5-21b6-4551-a410-76729694a13e.webp">
@@ -38,17 +38,7 @@
 <script defer src="https://www.yundandan.cc/assets/theme/image-viewer.js"></script>
 
 <script defer src="https://www.yundandan.cc/assets/theme/interactions.js"></script>
-<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9HNDQC290C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-9HNDQC290C');
-</script>
-
+<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements-1.0.8.js"></script>
 
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/appearance.css">
 <script defer src="https://www.yundandan.cc/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-9HNDQC290C" data-site-hosts="www.yundandan.cc"></script></head>
@@ -238,7 +228,7 @@
 </main>
 
 <footer class="site-footer">
-<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="sponsored noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="sponsored noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
 <span>© 2026 云淡淡机场指南</span>
 </footer>
 

@@ -14,20 +14,20 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="云淡淡机场指南">
 <meta property="og:locale" content="zh_CN">
-
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://www.yundandan.cc/assets/media/63bbdac8-1da4-4108-b04c-cf95d0720002.webp"><meta property="og:image:alt" content="同一台电脑Chrome能用，Firefox不能用？先检查浏览器代理来源">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="同一台电脑Chrome能用，Firefox不能用？先检查浏览器代理来源">
 <meta name="twitter:description" content="当同一设备只有Firefox访问异常时，先核对系统代理、手动代理、PAC与扩展控制，使用同目标对照法判断浏览器设置是否参与了故障。">
-
-<meta name="author" content="王牌飞行员"><meta property="article:published_time" content="2026-09-22T12:22:04&#43;08:00"><meta property="article:modified_time" content="2026-09-22T12:22:41&#43;08:00"><meta property="article:tag" content="故障排查"><meta property="article:tag" content="代理分流">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/firefox-proxy-source-check/#article","@type":"BlogPosting","author":{"@type":"Person","name":"王牌飞行员"},"dateModified":"2026-09-22T12:22:41+08:00","datePublished":"2026-09-22T12:22:04+08:00","description":"当同一设备只有Firefox访问异常时，先核对系统代理、手动代理、PAC与扩展控制，使用同目标对照法判断浏览器设置是否参与了故障。","headline":"同一台电脑Chrome能用，Firefox不能用？先检查浏览器代理来源","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/firefox-proxy-source-check/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/firefox-proxy-source-check/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/firefox-proxy-source-check/","name":"同一台电脑Chrome能用，Firefox不能用？先检查浏览器代理来源","position":2}]}]}</script>
-
+<meta name="twitter:image" content="https://www.yundandan.cc/assets/media/63bbdac8-1da4-4108-b04c-cf95d0720002.webp"><meta name="twitter:image:alt" content="同一台电脑Chrome能用，Firefox不能用？先检查浏览器代理来源">
+<meta name="author" content="王牌飞行员"><meta property="article:published_time" content="2026-09-22T12:22:04&#43;08:00"><meta property="article:modified_time" content="2026-12-09T21:13:57&#43;08:00"><meta property="article:tag" content="故障排查"><meta property="article:tag" content="代理分流">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/firefox-proxy-source-check/#article","@type":"BlogPosting","author":{"@type":"Person","name":"王牌飞行员"},"dateModified":"2026-12-09T21:13:57+08:00","datePublished":"2026-09-22T12:22:04+08:00","description":"当同一设备只有Firefox访问异常时，先核对系统代理、手动代理、PAC与扩展控制，使用同目标对照法判断浏览器设置是否参与了故障。","headline":"同一台电脑Chrome能用，Firefox不能用？先检查浏览器代理来源","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/firefox-proxy-source-check/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/firefox-proxy-source-check/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/firefox-proxy-source-check/","name":"同一台电脑Chrome能用，Firefox不能用？先检查浏览器代理来源","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https:\/\/www.yundandan.cc\/posts\/firefox-proxy-source-check\/#article","image":["https://www.yundandan.cc/assets/media/63bbdac8-1da4-4108-b04c-cf95d0720002.webp"]}</script>
 
 <script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/style.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/advertisements.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/search.css"><script defer src="https://www.yundandan.cc/assets/theme/search.js"></script>
-<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-image-dimensions-1.0.8.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/viewer.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/reader.css">
 <link rel="icon" href="https://www.yundandan.cc/assets/media/388945f5-21b6-4551-a410-76729694a13e.webp">
@@ -38,17 +38,7 @@
 <script defer src="https://www.yundandan.cc/assets/theme/image-viewer.js"></script>
 
 <script defer src="https://www.yundandan.cc/assets/theme/interactions.js"></script>
-<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9HNDQC290C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-9HNDQC290C');
-</script>
-
+<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements-1.0.8.js"></script>
 
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/appearance.css">
 <script defer src="https://www.yundandan.cc/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-9HNDQC290C" data-site-hosts="www.yundandan.cc"></script></head>
@@ -129,6 +119,11 @@
 <h2 id="heading-3">浏览器正常后再做真实任务</h2>
 <p>打开首页只是起点。根据自己的用途完成登录、内容加载或一次互动，确认目标任务恢复，而不是仅有一个页面偶然打开。</p>
 <p>这类问题不适合用“换一家机场就一定好”来解释。先确认浏览器代理来源，能帮助你把客户端、浏览器和目标服务分开判断，也能让后续机场推荐比较更公平。</p>
+<h2 id="heading-4">相关问题与进一步阅读</h2>
+<ul>
+<li><a href="https://www.yundandan.cc/posts/v2rayn-system-proxy-state/">系统代理设置名称的含义</a>。浏览器与其他应用的状态可能不同，先从系统设置的含义了解问题。</li>
+<li><a href="https://www.yundandan.cc/posts/iphone-safari-extension-site-check/">浏览器单站问题与整机联网问题的区分</a>。同一现象也可能出现在移动浏览器中，可比较不同平台的症状分类。</li>
+</ul>
 </div>
 <div class="article-likes" data-pagefind-ignore>
 <button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
@@ -142,7 +137,7 @@
 </article>
 
 <div class="article-rail">
-<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">先让对照真正可比</a><a class="level-2" href="#firefox">Firefox可以单独选择代理来源</a><a class="level-2" href="#heading-1">四项值得先看</a><a class="level-2" href="#heading-2">用最小改动验证判断</a><a class="level-2" href="#heading-3">浏览器正常后再做真实任务</a></nav></aside>
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">先让对照真正可比</a><a class="level-2" href="#firefox">Firefox可以单独选择代理来源</a><a class="level-2" href="#heading-1">四项值得先看</a><a class="level-2" href="#heading-2">用最小改动验证判断</a><a class="level-2" href="#heading-3">浏览器正常后再做真实任务</a><a class="level-2" href="#heading-4">相关问题与进一步阅读</a></nav></aside>
 <aside class="ad-slot" aria-label="文章相关内容" data-ad-position="article_sidebar" data-pagefind-ignore><a class="ad-card ad-card-mixed" href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="sponsored noopener noreferrer" aria-label="FlyBit · 文章推荐（在新标签页打开）" data-ad-link>
 <img class="ad-image" src="https://www.yundandan.cc/assets/media/a5235637-d88c-4eac-984a-ea7aff526fc6.png" alt="FlyBit · 文章推荐" loading="lazy" decoding="async" width="150" height="150">
 <div class="ad-copy"><h3>FlyBit</h3>
@@ -158,7 +153,7 @@
 </main>
 
 <footer class="site-footer">
-<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="sponsored noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="sponsored noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
 <span>© 2026 云淡淡机场指南</span>
 </footer>
 

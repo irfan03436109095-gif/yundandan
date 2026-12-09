@@ -14,20 +14,20 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="云淡淡机场指南">
 <meta property="og:locale" content="zh_CN">
-
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://www.yundandan.cc/assets/media/07028d9f-b826-4ac0-abc2-2dc8a388a63c.webp"><meta property="og:image:alt" content="机场订阅更新失败：超时、401、403和429应该分别查什么？">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="机场订阅更新失败：超时、401、403和429应该分别查什么？">
 <meta name="twitter:description" content="将网络超时与HTTP响应分开处理，解释401、403和429的基本含义，并按链接、资格、限流提示和错误记录确定下一步。">
-
-<meta name="author" content="王牌飞行员"><meta property="article:published_time" content="2026-09-22T12:26:10&#43;08:00"><meta property="article:modified_time" content="2026-09-22T12:26:48&#43;08:00"><meta property="article:tag" content="订阅链接"><meta property="article:tag" content="故障排查">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/subscription-error-first-response/#article","@type":"BlogPosting","author":{"@type":"Person","name":"王牌飞行员"},"dateModified":"2026-09-22T12:26:48+08:00","datePublished":"2026-09-22T12:26:10+08:00","description":"将网络超时与HTTP响应分开处理，解释401、403和429的基本含义，并按链接、资格、限流提示和错误记录确定下一步。","headline":"机场订阅更新失败：超时、401、403和429应该分别查什么？","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/subscription-error-first-response/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/subscription-error-first-response/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/subscription-error-first-response/","name":"机场订阅更新失败：超时、401、403和429应该分别查什么？","position":2}]}]}</script>
-
+<meta name="twitter:image" content="https://www.yundandan.cc/assets/media/07028d9f-b826-4ac0-abc2-2dc8a388a63c.webp"><meta name="twitter:image:alt" content="机场订阅更新失败：超时、401、403和429应该分别查什么？">
+<meta name="author" content="王牌飞行员"><meta property="article:published_time" content="2026-09-22T12:26:10&#43;08:00"><meta property="article:modified_time" content="2026-12-09T21:16:22&#43;08:00"><meta property="article:tag" content="订阅链接"><meta property="article:tag" content="故障排查">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/subscription-error-first-response/#article","@type":"BlogPosting","author":{"@type":"Person","name":"王牌飞行员"},"dateModified":"2026-12-09T21:16:22+08:00","datePublished":"2026-09-22T12:26:10+08:00","description":"将网络超时与HTTP响应分开处理，解释401、403和429的基本含义，并按链接、资格、限流提示和错误记录确定下一步。","headline":"机场订阅更新失败：超时、401、403和429应该分别查什么？","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/subscription-error-first-response/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/subscription-error-first-response/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/subscription-error-first-response/","name":"机场订阅更新失败：超时、401、403和429应该分别查什么？","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https:\/\/www.yundandan.cc\/posts\/subscription-error-first-response\/#article","image":["https://www.yundandan.cc/assets/media/07028d9f-b826-4ac0-abc2-2dc8a388a63c.webp"]}</script>
 
 <script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/style.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/advertisements.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/search.css"><script defer src="https://www.yundandan.cc/assets/theme/search.js"></script>
-<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-image-dimensions-1.0.8.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/viewer.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/reader.css">
 <link rel="icon" href="https://www.yundandan.cc/assets/media/388945f5-21b6-4551-a410-76729694a13e.webp">
@@ -38,17 +38,7 @@
 <script defer src="https://www.yundandan.cc/assets/theme/image-viewer.js"></script>
 
 <script defer src="https://www.yundandan.cc/assets/theme/interactions.js"></script>
-<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9HNDQC290C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-9HNDQC290C');
-</script>
-
+<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements-1.0.8.js"></script>
 
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/appearance.css">
 <script defer src="https://www.yundandan.cc/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-9HNDQC290C" data-site-hosts="www.yundandan.cc"></script></head>
@@ -129,6 +119,10 @@
 <h2 id="heading-2">恢复以后还要确认配置内容</h2>
 <p>更新不报错后，核对配置名称、节点内容与当前账户预期，再完成一次实际访问。收到一个网页或提示页，不等于得到了客户端能够使用的订阅。</p>
 <p>需要求助时，提供日期、时区、客户端版本、响应码和脱敏错误文本。不要公开完整订阅地址、Cookie或身份令牌。清楚区分错误类型，通常比一句“更新不了”更容易得到针对性答复。</p>
+<h2 id="heading-3">相关问题与进一步阅读</h2>
+<ul>
+<li><a href="https://www.yundandan.cc/posts/support-request-useful-record/">向客服提交有用且脱敏的错误记录</a>。涉及登录权限和访问错误时，保留错误码及时间，提交给有授权的服务支持人员。</li>
+</ul>
 </div>
 <div class="article-likes" data-pagefind-ignore>
 <button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
@@ -142,7 +136,7 @@
 </article>
 
 <div class="article-rail">
-<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">第一步：看有没有明确响应码</a><a class="level-2" href="#heading-1">超时：先缩小网络范围</a><a class="level-2" href="#401403">401或403：回到账号与链接状态</a><a class="level-2" href="#429">429：减少重复请求</a><a class="level-2" href="#heading-2">恢复以后还要确认配置内容</a></nav></aside>
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">第一步：看有没有明确响应码</a><a class="level-2" href="#heading-1">超时：先缩小网络范围</a><a class="level-2" href="#401403">401或403：回到账号与链接状态</a><a class="level-2" href="#429">429：减少重复请求</a><a class="level-2" href="#heading-2">恢复以后还要确认配置内容</a><a class="level-2" href="#heading-3">相关问题与进一步阅读</a></nav></aside>
 <aside class="ad-slot" aria-label="文章相关内容" data-ad-position="article_sidebar" data-pagefind-ignore><a class="ad-card ad-card-mixed" href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="sponsored noopener noreferrer" aria-label="FlyBit · 文章推荐（在新标签页打开）" data-ad-link>
 <img class="ad-image" src="https://www.yundandan.cc/assets/media/a5235637-d88c-4eac-984a-ea7aff526fc6.png" alt="FlyBit · 文章推荐" loading="lazy" decoding="async" width="150" height="150">
 <div class="ad-copy"><h3>FlyBit</h3>
@@ -158,7 +152,7 @@
 </main>
 
 <footer class="site-footer">
-<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="sponsored noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="sponsored noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
 <span>© 2026 云淡淡机场指南</span>
 </footer>
 

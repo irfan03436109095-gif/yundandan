@@ -5,29 +5,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>iPhone 开低电量模式后应用不刷新？先分清前台请求与后台活动 · 云淡淡机场指南</title>
-<meta name="description" content="iPhone 低电量模式下应用不刷新如何排查？区分前台请求、后台 App 刷新和客户端连接状态，记录一项设置的对照与实际验收范围。">
-<meta name="keywords" content="机场推荐,iPhone低电量模式,后台App刷新,新手排障">
+<meta name="description" content="iPhone 开启低电量模式后 App 不刷新怎么办？了解 Apple 说明中的后台刷新影响，分别记录前台请求、后台活动和通知状态，判断是省电模式相关现象还是其他应用问题。">
+<meta name="keywords" content="iPhone低电量模式应用不刷新,iPhone后台App刷新,省电模式,消息延迟">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://www.yundandan.cc/posts/iphone-low-power-background-check/">
 <meta property="og:title" content="iPhone 开低电量模式后应用不刷新？先分清前台请求与后台活动">
-<meta property="og:description" content="iPhone 低电量模式下应用不刷新如何排查？区分前台请求、后台 App 刷新和客户端连接状态，记录一项设置的对照与实际验收范围。">
+<meta property="og:description" content="iPhone 开启低电量模式后 App 不刷新怎么办？了解 Apple 说明中的后台刷新影响，分别记录前台请求、后台活动和通知状态，判断是省电模式相关现象还是其他应用问题。">
 <meta property="og:url" content="https://www.yundandan.cc/posts/iphone-low-power-background-check/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="云淡淡机场指南">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://www.yundandan.cc/assets/media/05404f21-ddee-4200-ac24-66fcf505f22b.png"><meta property="og:image:alt" content="iPhone 开低电量模式后应用不刷新？先分清前台请求与后台活动">
+<meta property="og:image" content="https://www.yundandan.cc/assets/media/7f33ae58-2249-4982-a934-e6c904112b7d.webp"><meta property="og:image:alt" content="iPhone 开低电量模式后应用不刷新？先分清前台请求与后台活动">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="iPhone 开低电量模式后应用不刷新？先分清前台请求与后台活动">
-<meta name="twitter:description" content="iPhone 低电量模式下应用不刷新如何排查？区分前台请求、后台 App 刷新和客户端连接状态，记录一项设置的对照与实际验收范围。">
-<meta name="twitter:image" content="https://www.yundandan.cc/assets/media/05404f21-ddee-4200-ac24-66fcf505f22b.png"><meta name="twitter:image:alt" content="iPhone 开低电量模式后应用不刷新？先分清前台请求与后台活动">
-<meta name="author" content="淡定点"><meta property="article:published_time" content="2026-10-10T09:30:23&#43;08:00"><meta property="article:modified_time" content="2026-11-22T23:11:46&#43;08:00"><meta property="article:tag" content="机场推荐"><meta property="article:tag" content="故障排查">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/iphone-low-power-background-check/#article","@type":"BlogPosting","author":{"@type":"Person","name":"淡定点"},"dateModified":"2026-11-22T23:11:46+08:00","datePublished":"2026-10-10T09:30:23+08:00","description":"iPhone 低电量模式下应用不刷新如何排查？区分前台请求、后台 App 刷新和客户端连接状态，记录一项设置的对照与实际验收范围。","headline":"iPhone 开低电量模式后应用不刷新？先分清前台请求与后台活动","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/iphone-low-power-background-check/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/iphone-low-power-background-check/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/iphone-low-power-background-check/","name":"iPhone 开低电量模式后应用不刷新？先分清前台请求与后台活动","position":2}]}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https:\/\/www.yundandan.cc\/posts\/iphone-low-power-background-check\/#article","image":["https://www.yundandan.cc/assets/media/05404f21-ddee-4200-ac24-66fcf505f22b.png"]}</script>
+<meta name="twitter:description" content="iPhone 开启低电量模式后 App 不刷新怎么办？了解 Apple 说明中的后台刷新影响，分别记录前台请求、后台活动和通知状态，判断是省电模式相关现象还是其他应用问题。">
+<meta name="twitter:image" content="https://www.yundandan.cc/assets/media/7f33ae58-2249-4982-a934-e6c904112b7d.webp"><meta name="twitter:image:alt" content="iPhone 开低电量模式后应用不刷新？先分清前台请求与后台活动">
+<meta name="author" content="淡定点"><meta property="article:published_time" content="2026-10-10T09:30:23&#43;08:00"><meta property="article:modified_time" content="2026-12-09T21:15:11&#43;08:00"><meta property="article:tag" content="机场推荐"><meta property="article:tag" content="故障排查">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/iphone-low-power-background-check/#article","@type":"BlogPosting","author":{"@type":"Person","name":"淡定点"},"dateModified":"2026-12-09T21:15:11+08:00","datePublished":"2026-10-10T09:30:23+08:00","description":"iPhone 开启低电量模式后 App 不刷新怎么办？了解 Apple 说明中的后台刷新影响，分别记录前台请求、后台活动和通知状态，判断是省电模式相关现象还是其他应用问题。","headline":"iPhone 开低电量模式后应用不刷新？先分清前台请求与后台活动","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/iphone-low-power-background-check/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/iphone-low-power-background-check/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/iphone-low-power-background-check/","name":"iPhone 开低电量模式后应用不刷新？先分清前台请求与后台活动","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https:\/\/www.yundandan.cc\/posts\/iphone-low-power-background-check\/#article","image":["https://www.yundandan.cc/assets/media/7f33ae58-2249-4982-a934-e6c904112b7d.webp"]}</script>
 
 <script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/style.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/advertisements.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/search.css"><script defer src="https://www.yundandan.cc/assets/theme/search.js"></script>
-<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-image-dimensions-1.0.8.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/viewer.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/reader.css">
 <link rel="icon" href="https://www.yundandan.cc/assets/media/388945f5-21b6-4551-a410-76729694a13e.webp">
@@ -38,17 +38,7 @@
 <script defer src="https://www.yundandan.cc/assets/theme/image-viewer.js"></script>
 
 <script defer src="https://www.yundandan.cc/assets/theme/interactions.js"></script>
-<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9HNDQC290C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-9HNDQC290C');
-</script>
-
+<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements-1.0.8.js"></script>
 
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/appearance.css">
 <script defer src="https://www.yundandan.cc/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-9HNDQC290C" data-site-hosts="www.yundandan.cc"></script></head>
@@ -90,7 +80,7 @@
 </header>
 <div class="prose"><p>iPhone 上的应用退到后台后不更新，打开它却能加载内容，这种现象先记录前台和后台的区别。不要因为同时开着代理，就直接把延后刷新归为机场掉线。</p>
 <p>本文适合自己的 iPhone。围绕一项省电状态做观察，不要求长期关闭省电功能，也不重置整机网络或删除客户端配置。</p>
-<p><img src="https://www.yundandan.cc/assets/media/05404f21-ddee-4200-ac24-66fcf505f22b.png" alt="手机省电状态下前台任务和后台刷新分别观察的示意"></p>
+<p><img src="https://www.yundandan.cc/assets/media/7f33ae58-2249-4982-a934-e6c904112b7d.webp" alt="手机省电状态下前台任务和后台刷新分别观察的示意"></p>
 <p><em>示意图：前台请求与后台活动分开核对，不由省电状态推断全部连接。</em></p>
 <h2 id="heading">低电量模式有哪些已知影响</h2>
 <p><a href="https://support.apple.com/en-us/101604">Apple 官方说明</a>将低电量模式描述为减少后台活动以延长续航，并列出关闭后台 App 刷新、自动下载和邮件获取等影响。</p>
@@ -137,6 +127,11 @@
 <li><a href="https://support.apple.com/en-us/101604">Apple：低电量模式与后台活动</a></li>
 </ul>
 <p>官方资料核验日期：2026-10-10。本文的操作与判断方法供读者自行核对，不代表本站对某家机场的实测结论。</p>
+<h2 id="heading-5">相关问题与进一步阅读</h2>
+<ul>
+<li><a href="https://www.yundandan.cc/posts/iphone-proxy-notification-delay-apns-check/">消息延迟与通知权限</a></li>
+<li><a href="https://www.yundandan.cc/posts/iphone-vpn-battery-usage-check/">iPhone 电池使用记录的观察方法</a>。低电量模式之外，可用系统的电池活动记录查看前后台表现。</li>
+</ul>
 </div>
 <div class="article-likes" data-pagefind-ignore>
 <button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
@@ -150,7 +145,7 @@
 </article>
 
 <div class="article-rail">
-<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">低电量模式有哪些已知影响</a><a class="level-2" href="#heading-1">先写清具体失败任务</a><a class="level-2" href="#heading-2">做一次只改变省电状态的观察</a><a class="level-2" href="#heading-3">结果如何解释</a><a class="level-2" href="#heading-4">来源与核验日期</a></nav></aside>
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">低电量模式有哪些已知影响</a><a class="level-2" href="#heading-1">先写清具体失败任务</a><a class="level-2" href="#heading-2">做一次只改变省电状态的观察</a><a class="level-2" href="#heading-3">结果如何解释</a><a class="level-2" href="#heading-4">来源与核验日期</a><a class="level-2" href="#heading-5">相关问题与进一步阅读</a></nav></aside>
 <aside class="ad-slot" aria-label="文章相关内容" data-ad-position="article_sidebar" data-pagefind-ignore><a class="ad-card ad-card-mixed" href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="sponsored noopener noreferrer" aria-label="FlyBit · 文章推荐（在新标签页打开）" data-ad-link>
 <img class="ad-image" src="https://www.yundandan.cc/assets/media/a5235637-d88c-4eac-984a-ea7aff526fc6.png" alt="FlyBit · 文章推荐" loading="lazy" decoding="async" width="150" height="150">
 <div class="ad-copy"><h3>FlyBit</h3>
@@ -166,7 +161,7 @@
 </main>
 
 <footer class="site-footer">
-<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="sponsored noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="sponsored noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
 <span>© 2026 云淡淡机场指南</span>
 </footer>
 

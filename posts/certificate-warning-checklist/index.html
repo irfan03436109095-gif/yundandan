@@ -14,20 +14,20 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="云淡淡机场指南">
 <meta property="og:locale" content="zh_CN">
-
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://www.yundandan.cc/assets/media/706b1ec1-c97f-49e1-a051-687b451d1782.webp"><meta property="og:image:alt" content="机场官网或订阅出现证书错误，为什么不该直接点忽略？">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="机场官网或订阅出现证书错误，为什么不该直接点忽略？">
 <meta name="twitter:description" content="从访问域名、设备时间和受信任证书链检查HTTPS错误，区分网页证书与代理连接问题，并说明为什么跳过校验不能作为正式修复。">
-
-<meta name="author" content="王牌飞行员"><meta property="article:published_time" content="2026-09-22T12:26:19&#43;08:00"><meta property="article:modified_time" content="2026-09-22T12:26:56&#43;08:00"><meta property="article:tag" content="隐私安全"><meta property="article:tag" content="故障排查">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/certificate-warning-checklist/#article","@type":"BlogPosting","author":{"@type":"Person","name":"王牌飞行员"},"dateModified":"2026-09-22T12:26:56+08:00","datePublished":"2026-09-22T12:26:19+08:00","description":"从访问域名、设备时间和受信任证书链检查HTTPS错误，区分网页证书与代理连接问题，并说明为什么跳过校验不能作为正式修复。","headline":"机场官网或订阅出现证书错误，为什么不该直接点忽略？","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/certificate-warning-checklist/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/certificate-warning-checklist/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/certificate-warning-checklist/","name":"机场官网或订阅出现证书错误，为什么不该直接点忽略？","position":2}]}]}</script>
-
+<meta name="twitter:image" content="https://www.yundandan.cc/assets/media/706b1ec1-c97f-49e1-a051-687b451d1782.webp"><meta name="twitter:image:alt" content="机场官网或订阅出现证书错误，为什么不该直接点忽略？">
+<meta name="author" content="王牌飞行员"><meta property="article:published_time" content="2026-09-22T12:26:19&#43;08:00"><meta property="article:modified_time" content="2026-12-09T21:13:49&#43;08:00"><meta property="article:tag" content="隐私安全"><meta property="article:tag" content="故障排查">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.yundandan.cc/posts/certificate-warning-checklist/#article","@type":"BlogPosting","author":{"@type":"Person","name":"王牌飞行员"},"dateModified":"2026-12-09T21:13:49+08:00","datePublished":"2026-09-22T12:26:19+08:00","description":"从访问域名、设备时间和受信任证书链检查HTTPS错误，区分网页证书与代理连接问题，并说明为什么跳过校验不能作为正式修复。","headline":"机场官网或订阅出现证书错误，为什么不该直接点忽略？","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.yundandan.cc/posts/certificate-warning-checklist/","@type":"WebPage"},"url":"https://www.yundandan.cc/posts/certificate-warning-checklist/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.yundandan.cc/","name":"云淡淡机场指南","position":1},{"@type":"ListItem","item":"https://www.yundandan.cc/posts/certificate-warning-checklist/","name":"机场官网或订阅出现证书错误，为什么不该直接点忽略？","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https:\/\/www.yundandan.cc\/posts\/certificate-warning-checklist\/#article","image":["https://www.yundandan.cc/assets/media/706b1ec1-c97f-49e1-a051-687b451d1782.webp"]}</script>
 
 <script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/style.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/advertisements.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/search.css"><script defer src="https://www.yundandan.cc/assets/theme/search.js"></script>
-<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css">
+<link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/skin.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-images.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/home-recommendations-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/ios-glass-1.0.6.css"><link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/seo-image-dimensions-1.0.8.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/viewer.css">
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/reader.css">
 <link rel="icon" href="https://www.yundandan.cc/assets/media/388945f5-21b6-4551-a410-76729694a13e.webp">
@@ -38,17 +38,7 @@
 <script defer src="https://www.yundandan.cc/assets/theme/image-viewer.js"></script>
 
 <script defer src="https://www.yundandan.cc/assets/theme/interactions.js"></script>
-<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9HNDQC290C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-9HNDQC290C');
-</script>
-
+<script defer src="https://www.yundandan.cc/assets/theme/seo-enhancements-1.0.8.js"></script>
 
 <link rel="stylesheet" href="https://www.yundandan.cc/assets/theme/appearance.css">
 <script defer src="https://www.yundandan.cc/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-9HNDQC290C" data-site-hosts="www.yundandan.cc"></script></head>
@@ -105,6 +95,10 @@
 <p>回到原来的HTTPS目标，在保持证书验证开启的情况下重新访问。页面或订阅正常响应、身份检查通过，再继续后续操作。</p>
 <p>不要把改用HTTP、关闭证书验证或忽略浏览器警告描述为“HTTPS恢复正常”。服务方需要修复时，保留错误截图和时间，等待其正式处理。</p>
 <p>保护账号入口的可信度，本身就是选择机场时需要观察的维护能力。证书问题是否被清楚解释与处理，比一个掩盖错误的临时开关更有参考价值。</p>
+<h2 id="heading-5">相关问题与进一步阅读</h2>
+<ul>
+<li><a href="https://www.yundandan.cc/posts/subscription-shared-accidentally/">私有订阅资料意外暴露后的风险判断</a>。如果安全警告出现前曾向陌生页面发送个人资料，还应评估可能的资料暴露范围。</li>
+</ul>
 </div>
 <div class="article-likes" data-pagefind-ignore>
 <button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
@@ -118,7 +112,7 @@
 </article>
 
 <div class="article-rail">
-<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">证书检查在确认什么</a><a class="level-2" href="#heading-1">先核对访问目标</a><a class="level-2" href="#heading-2">再检查本机基础状态</a><a class="level-2" href="#heading-3">用有限对照区分范围</a><a class="level-2" href="#heading-4">等待真正的修复信号</a></nav></aside>
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">证书检查在确认什么</a><a class="level-2" href="#heading-1">先核对访问目标</a><a class="level-2" href="#heading-2">再检查本机基础状态</a><a class="level-2" href="#heading-3">用有限对照区分范围</a><a class="level-2" href="#heading-4">等待真正的修复信号</a><a class="level-2" href="#heading-5">相关问题与进一步阅读</a></nav></aside>
 <aside class="ad-slot" aria-label="文章相关内容" data-ad-position="article_sidebar" data-pagefind-ignore><a class="ad-card ad-card-mixed" href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="sponsored noopener noreferrer" aria-label="FlyBit · 文章推荐（在新标签页打开）" data-ad-link>
 <img class="ad-image" src="https://www.yundandan.cc/assets/media/a5235637-d88c-4eac-984a-ea7aff526fc6.png" alt="FlyBit · 文章推荐" loading="lazy" decoding="async" width="150" height="150">
 <div class="ad-copy"><h3>FlyBit</h3>
@@ -134,7 +128,7 @@
 </main>
 
 <footer class="site-footer">
-<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=gPinVG8C" target="_blank" rel="sponsored noopener noreferrer">FlyBit</a><a href="https://99ba.net/#/register?code=sExBbdk9" target="_blank" rel="sponsored noopener noreferrer">99吧</a><a href="https://t.me/five_91" target="_blank" rel="noopener noreferrer">Telegram联系</a><a href="https://t.me/RouteRadarCN" target="_blank" rel="noopener noreferrer">Telegram频道</a></nav>
 <span>© 2026 云淡淡机场指南</span>
 </footer>
 
